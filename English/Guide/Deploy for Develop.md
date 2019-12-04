@@ -10,7 +10,7 @@ Please manually download and install following runtimes, IDEs and browser proper
 
 ## Runtimes or SDKs
 
-- [.NET Core 3.0 SDK or later](https://dotnet.microsoft.com/download)
+- [.NET Core 3.1 SDK or later](https://dotnet.microsoft.com/download)
 - [Node.js 13.1.0 or later](https://nodejs.org/en/)
 - [Yarn 1.19.1 or later](https://yarnpkg.com/en/docs/install)
 
