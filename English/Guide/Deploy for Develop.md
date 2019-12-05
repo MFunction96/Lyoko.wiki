@@ -38,19 +38,19 @@ Please manually download and install following runtimes, IDEs and browser proper
 
 - [Powershell Core 6 or later](https://docs.microsoft.com/en-us/powershell/scripting/install/installing-powershell?view=powershell-6)
 
-# Step 2. Set up third party components
+# Step 2. Set up third-party components
 
 ~~Comming soon...~~
 
 # Step 3. Configure Environment
 
-> The directory which contains `Lyoko.sln` will be marked as `$(SolutionDir)`.
+> The directory which contains `Lyoko.sln` will be marked as `$(SolutionDir)`. For instance, the full path of `Lyoko.sln` is `C:\myrepo\Lyoko\Lyoko.sln` or `~/Lyoko/Lyoko.sln`. The varient `$(SolutionDir)` will be `C:\myrepo\Lyoko\` or `~/Lyoko/`.
 >
 > `$(SolutionDir)/src` will be marked as `$(DotnetDir)`.
 >
 > `$(SolutionDir)/src/ClientApp` will be marked as `$(SpaDir)`.
 
-> Please repleace these varients to your environment at this step.
+> Please repleace these varients to your actul environment at this step.
 
 ## Job 1. Trust SSL Certificate for Development
 
@@ -58,7 +58,7 @@ Please manually install and trust **one of certificates** in `$(DotnetDir)/Certi
 
 ## Job 2. Restore Nuget Packages
 
-> This job needs stable network.
+> This job requires stable network.
 
 > If you are using `Visual Studio` for development, you can skip this job because of automatic solution initialization.
 
@@ -80,7 +80,7 @@ Finally, wait a few seconds until completed.
 
 ## Job 3. Restore npm Packages
 
-> This job needs stable network.
+> This job requires stable network.
 
 > If you are using `WebStorm` for development, you can skip this job because of automatic solution initialization.
 
