@@ -4,15 +4,17 @@ It is best to develop `Lyoko` with IDEs on Windows Platform. The following conte
 
 # Step 1. Set up Develop Environment
 
-Please manually download and install following runtimes, IDEs and browser properly.
+Please manually download and install following runtimes, IDEs, browser and third-party components properly.
+
+> Recommend to install **latest stable** version with **default** configuration.
 
 > It is best to reboot your computer after installation to continue next steps.
 
 ## Runtimes or SDKs
 
 - [.NET Core 3.1 SDK or later](https://dotnet.microsoft.com/download)
-- [Node.js 13.1.0 or later](https://nodejs.org/en/)
-- [Yarn 1.19.1 or later](https://yarnpkg.com/en/docs/install)
+- [Node.js 13.5.0 or later](https://nodejs.org/en/)
+- [Yarn 1.21.1 or later](https://yarnpkg.com/en/docs/install)
 
 ### Additional Requirements on ARM
 - GNU/C++ Toolchains 8.3.0 or later
@@ -21,34 +23,42 @@ Please manually download and install following runtimes, IDEs and browser proper
 ## Browser
 
 - [Chrome Version 78 or later](https://www.google.com/chrome/)
+
+    or
+
 - [Firefox Developer Edition Version 71 or later](https://www.mozilla.org/en-US/firefox/developer/)
 
-## IDE
+## IDEs
 
 - [Visual Studio 2019 or later](https://visualstudio.microsoft.com/downloads/)
     - ASP.NET and Web development
     - .NET Core Cross-Platform Development
 - [Webstorm 2019.2.4 or later](https://www.jetbrains.com/webstorm/)
 
+## Third-Party Components
+
+- [MariaDB 10.3 or later](https://downloads.mariadb.org/)
+- [Redis 5.0.7 or later](https://redis.io/download)
+
 ## Addon (Optional)
 
 - [Resharper 2019.2 or later](https://www.jetbrains.com/resharper/)
+
+## Data Access (Optional)
+
+- [HeidiSQL](https://www.heidisql.com/download.php)
 
 ## Terminal (Optional)
 
 - [Powershell Core 6 or later](https://docs.microsoft.com/en-us/powershell/scripting/install/installing-powershell?view=powershell-6)
 
-# Step 2. Set up third-party components
+# Step 2. Configure Environment
 
-~~Comming soon...~~
+The directory which contains `Lyoko.sln` will be marked as `$(SolutionDir)`. For instance, the full path of `Lyoko.sln` is `C:\myrepo\Lyoko\Lyoko.sln` or `~/Lyoko/Lyoko.sln`. The varient `$(SolutionDir)` will be `C:\myrepo\Lyoko\` or `~/Lyoko/`.
 
-# Step 3. Configure Environment
+`$(SolutionDir)/src` will be marked as `$(DotnetDir)`.
 
-> The directory which contains `Lyoko.sln` will be marked as `$(SolutionDir)`. For instance, the full path of `Lyoko.sln` is `C:\myrepo\Lyoko\Lyoko.sln` or `~/Lyoko/Lyoko.sln`. The varient `$(SolutionDir)` will be `C:\myrepo\Lyoko\` or `~/Lyoko/`.
->
-> `$(SolutionDir)/src` will be marked as `$(DotnetDir)`.
->
-> `$(SolutionDir)/src/ClientApp` will be marked as `$(SpaDir)`.
+`$(SolutionDir)/src/ClientApp` will be marked as `$(SpaDir)`.
 
 > Please repleace these varients to your actul environment at this step.
 
@@ -62,7 +72,7 @@ Please manually install and trust **one of certificates** in `$(DotnetDir)/Certi
 
 > If you are using `Visual Studio` for development, you can skip this job because of automatic solution initialization.
 
-Please launch your terminal at `$(SolutionDir)`, recommend using [`Powershell Core`](https://docs.microsoft.com/en-us/powershell/scripting/install/installing-powershell?view=powershell-6).
+Please launch your terminal at `$(SolutionDir)`, recommend using `Powershell Core`.
 
 Or after lauching terminal whereever, change work directory to `$(DotnetDir)` manually with following command.
 
@@ -109,7 +119,13 @@ Finally, wait a few seconds until completed.
 > yarn config set sass_binary_site http://npm.taobao.org/mirrors/node-sass --global
 > ```
 
-# Step 4. Build and Launch Lyoko
+## Job 4.
+
+For simplification in this guidline, 
+
+
+
+# Step 3. Build and Launch Lyoko
 
 ## Job 1. Launch Front-End Application
 
